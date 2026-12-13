@@ -33,7 +33,14 @@
   .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
   .tags span { font-size: 12px; background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 2px 8px; }
-  .card.soon { border-style: dashed; opacity: .75; }
+  .card:has(h2 a):hover { border-color: var(--accent); }
+  .card h2 a { color: inherit; text-decoration: none; }
+  .card h2 a:hover { color: var(--accent); }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+  .actions a { font-size: 13.5px; font-weight: 600; text-decoration: none; color: var(--accent); border: 1px solid var(--accent); border-radius: 6px; padding: 5px 12px; }
+  .actions a.primary { background: var(--accent); color: var(--surface); }
+  .actions a:hover { filter: brightness(1.1); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   footer { margin-top: 48px; color: var(--muted); font-size: 13.5px; display: flex; gap: 16px; flex-wrap: wrap; }
   footer a { color: var(--accent); }
 </style>
@@ -50,10 +57,15 @@
       <p>Klickbare Nachbildung von acht Microsoft-365-Apps (Word, Excel, PowerPoint, Outlook, OneNote, Project, Access, Visio). Zu jedem Element: idMso, Gruppenrichtlinie, Registry, Intune-Einstellung – plus Richtlinien-Pakete, Menüband-Baukasten und configuration.xml-Generator.</p>
       <div class="tags"><span>M365 Apps</span><span>ADMX</span><span>Intune</span><span>customUI</span></div>
     </a>
-    <div class="card soon">
-      <h2>PowerShell-Toolbox</h2>
-      <p>Skripte für Administration und Automatisierung. Folgt in Kürze.</p>
-      <div class="tags"><span>PowerShell</span><span>Graph</span></div>
+    <div class="card">
+      <h2><a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report">M365 License Report ↗</a></h2>
+      <p>Lizenzmonitoring für Microsoft 365: Teams-Alarm, sobald eine Lizenz knapp wird, und geplanter Report in deiner Reihenfolge. Läuft mit Windows PowerShell 5.1 und PowerShell 7. App-only per Zertifikat mit nicht exportierbarem Schlüssel, Least Privilege, Webhook-URL im SecretStore. Einrichtung per Assistent, Konsolen-Installer oder komplett manuell.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report#option-a--setup-wizard-recommended">GUI-Installer</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report#option-b--console-installer">Skript-Installer</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/blob/main/M365-License-Report/Invoke-M365LicenseReport.ps1">Nur das Skript</a>
+      </div>
+      <div class="tags"><span>PowerShell</span><span>Graph</span><span>Entra ID</span><span>Teams</span><span>WPF</span><span>Pester</span></div>
     </div>
   </div>
   <footer>
