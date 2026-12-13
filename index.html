@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Pascal Donath">
-<meta name="description" content="Tools und Showcases rund um Microsoft 365 Apps, Intune und PowerShell – von Pascal Donath.">
-<title>AdminBench – Tools für Microsoft 365 Apps, Intune &amp; PowerShell</title>
+<meta name="description" content="Tools and showcases for Microsoft 365 Apps, Intune and PowerShell – by Pascal Donath.">
+<title>AdminBench – Tools for Microsoft 365 Apps, Intune &amp; PowerShell</title>
 <link rel="canonical" href="https://tools.pascal-donath.de/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,8 +13,8 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta property="og:site_name" content="AdminBench">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AdminBench – Tools für Microsoft 365 Apps, Intune &amp; PowerShell">
-<meta property="og:description" content="Tools und Showcases rund um Microsoft 365 Apps, Intune und PowerShell – von Pascal Donath.">
+<meta property="og:title" content="AdminBench – Tools for Microsoft 365 Apps, Intune &amp; PowerShell">
+<meta property="og:description" content="Tools and showcases for Microsoft 365 Apps, Intune and PowerShell – by Pascal Donath.">
 <meta property="og:url" content="https://tools.pascal-donath.de/">
 <meta property="og:image" content="https://tools.pascal-donath.de/office-admin-explorer/screenshot-explorer.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AdminBench", "alternateName": ["AdminBench by Pascal Donath", "tools.pascal-donath.de"], "url": "https://tools.pascal-donath.de/", "author": {"@type": "Person", "name": "Pascal Donath", "url": "https://github.com/PascalDonath"}}</script>
@@ -49,33 +49,33 @@
 <main>
   <header>
     <h1>AdminBench</h1>
-    <p>Showcases rund um Microsoft 365 Apps, Intune und PowerShell – gebaut aus der Praxis als technischer Service Owner.</p>
+    <p>Showcases for Microsoft 365 Apps, Intune and PowerShell – built from day-to-day work as a technical service owner.</p>
   </header>
   <div class="grid">
     <a class="card" href="office-admin-explorer/">
       <h2>Office Admin Explorer</h2>
-      <p>Klickbare Nachbildung von acht Microsoft-365-Apps (Word, Excel, PowerPoint, Outlook, OneNote, Project, Access, Visio). Zu jedem Element: idMso, Gruppenrichtlinie, Registry, Intune-Einstellung – plus Richtlinien-Pakete, Menüband-Baukasten und configuration.xml-Generator.</p>
+      <p>Clickable replica of eight Microsoft 365 apps (Word, Excel, PowerPoint, Outlook, OneNote, Project, Access, Visio). For every element: idMso, Group Policy, registry and Intune setting – plus policy packages, a ribbon builder and a configuration.xml generator.</p>
       <div class="tags"><span>M365 Apps</span><span>ADMX</span><span>Intune</span><span>customUI</span></div>
     </a>
     <div class="card">
-      <h2><a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask">M365 License Report – lokal ↗</a></h2>
-      <p>Lizenzmonitoring für Microsoft 365, läuft lokal als geplante Aufgabe auf einem Windows-Host: Teams-Alarm, sobald eine Lizenz knapp wird, und geplanter Report in deiner Reihenfolge. Läuft mit Windows PowerShell 5.1 und PowerShell 7. App-only per Zertifikat mit nicht exportierbarem Schlüssel, Least Privilege, Webhook-URL im SecretStore. Einrichtung per Assistent, Konsolen-Installer oder komplett manuell.</p>
+      <h2><a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask">M365 License Report – local ↗</a></h2>
+      <p>License monitoring for Microsoft 365, running locally as a scheduled task on a Windows host: a Teams alert as soon as a license runs low, and a scheduled report in your order. Works with Windows PowerShell 5.1 and PowerShell 7. App-only with a certificate and non-exportable key, least privilege, webhook URL in the SecretStore. Set up with the wizard, the console installer or fully by hand.</p>
       <div class="actions">
         <a class="primary" href="https://github.com/PascalDonath/PowerShell-Toolbox/releases/latest/download/M365-License-Report-ScheduledTask.zip">Download (ZIP)</a>
-        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask#option-a--setup-wizard-recommended">GUI-Installer</a>
-        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask#option-b--console-installer">Skript-Installer</a>
-        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/blob/main/M365-License-Report-ScheduledTask/Invoke-M365LicenseReport.ps1">Nur das Skript</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask#option-a--setup-wizard-recommended">Setup wizard</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-ScheduledTask#option-b--console-installer">Console installer</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/blob/main/M365-License-Report-ScheduledTask/Invoke-M365LicenseReport.ps1">Script only</a>
       </div>
       <div class="tags"><span>PowerShell</span><span>Graph</span><span>Entra ID</span><span>Teams</span><span>WPF</span><span>Pester</span></div>
     </div>
     <div class="card">
       <h2><a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-AzureAutomation">M365 License Report – Azure Automation ↗</a></h2>
-      <p>Dasselbe Lizenzmonitoring als Azure-Automation-Runbook: Managed Identity statt Zertifikat, kein Secret, kein Server. Der Assistent liest Lizenzen und Azure Policies live aus, übernimmt Pflicht-Tags, Regionen und einfache Namenskonventionen und lässt Azure das Deployment vorab gegen alle Policies prüfen – läuft damit auch in stark regulierten Subscriptions. Gehärtet ohne Private Endpoints, Kosten im Cent-Bereich.</p>
+      <p>The same license monitoring as an Azure Automation runbook: managed identity instead of a certificate, no secret, no server. The wizard reads licenses and Azure policies live, applies required tags, regions and simple naming conventions, and lets Azure validate the deployment against all policies up front – so it also runs in locked-down subscriptions. Hardened without private endpoints, costs in the cent range.</p>
       <div class="actions">
         <a class="primary" href="https://github.com/PascalDonath/PowerShell-Toolbox/releases/latest/download/M365-License-Report-AzureAutomation.zip">Download (ZIP)</a>
-        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-AzureAutomation#the-wizard">GUI-Installer</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-AzureAutomation#the-wizard">Setup wizard</a>
         <a href="https://github.com/PascalDonath/PowerShell-Toolbox/tree/main/M365-License-Report-AzureAutomation#works-with-your-policies">Policies</a>
-        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/blob/main/M365-License-Report-AzureAutomation/Invoke-M365LicenseReport.Runbook.ps1">Nur das Runbook</a>
+        <a href="https://github.com/PascalDonath/PowerShell-Toolbox/blob/main/M365-License-Report-AzureAutomation/Invoke-M365LicenseReport.Runbook.ps1">Runbook only</a>
       </div>
       <div class="tags"><span>Azure Automation</span><span>Managed Identity</span><span>Azure Policy</span><span>Graph</span><span>Teams</span><span>WPF</span><span>Pester</span></div>
     </div>
